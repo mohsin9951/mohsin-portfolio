@@ -1,0 +1,217 @@
+/* Reset and Base */
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body {
+    font-family: 'Roboto', sans-serif;
+    background:#f9f9f9;
+    color:#1a1a1a;
+    line-height:1.4;
+    font-size:14px;
+}
+a {
+    color:#2563eb;
+    text-decoration:none;
+}
+a:hover {
+    text-decoration:underline;
+}
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* HEADER */
+header#header {
+    position: sticky;
+    top:0;
+    background:#ffffff;
+    color:#1a1a1a;
+    z-index:1000;
+    height:120px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+.nav-container {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+    height:100%;
+}
+.nav-container ul {
+    display:flex;
+    list-style:none;
+}
+.nav-container ul li {
+    margin:0 10px;
+}
+.nav-container ul li a {
+    color:#1a1a1a;
+    font-weight:500;
+}
+.nav-container ul li a:hover {
+    color:#2563eb;
+}
+/* Profile picture border slightly darker blue */
+.nav-profile {
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    margin-right:8px;
+    object-fit:cover;
+    border:3px solid #60a5fa; /* slightly darker blue */
+}
+
+/* HERO */
+#hero {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+    flex-wrap:wrap;
+    background:#e6f2ff;
+}
+.hero-container {
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+}
+.hero-pic {
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:3px solid #60a5fa; /* slightly darker blue */
+    margin-right:20px;
+    object-fit:cover;
+}
+.hero-text {
+    max-width:700px;
+}
+.hero-text h1 {
+    font-size:2rem;
+    margin-bottom:8px;
+    color:#1a1a1a;
+}
+.subtitle {
+    color:#444444;
+    margin-bottom:8px;
+}
+.quote {
+    font-style:italic;
+    color:#555555;
+    margin-bottom:10px;
+}
+/* Buttons */
+.btn {
+    display:inline-block;
+    padding:8px 16px;
+    border-radius:5px;
+    background:#2563eb;
+    color:white;
+    font-weight:500;
+    margin-top:5px;
+    transition:0.3s;
+    font-size:13px;
+}
+.btn:hover {
+    background:#1e40af;
+}
+.btn.secondary {
+    background:#475569;
+}
+.btn.secondary:hover {
+    background:#334155;
+}
+/* Light button for Hero */
+.btn.light-btn {
+    background:#60a5fa;
+    color:#fff;
+}
+.btn.light-btn:hover {
+    background:#3b82f6;
+}
+
+/* SECTIONS */
+.section {
+    padding:30px 0;
+}
+.section h2 {
+    font-size:1.5rem;
+    margin-bottom:15px;
+    border-left:4px solid #2563eb;
+    padding-left:8px;
+}
+
+/* Cards */
+.card, .project-card {
+    background:#ffffff;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:12px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.05);
+    transition:0.3s;
+}
+.card:hover, .project-card:hover {
+    transform:translateY(-2px) scale(1.01);
+    box-shadow:0 8px 18px rgba(0,0,0,0.1);
+}
+
+/* Projects Grid */
+.projects-grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:12px;
+}
+
+/* Lists */
+ul {
+    list-style:disc;
+    padding-left:18px;
+    margin-top:5px;
+}
+ul li {
+    margin-bottom:4px;
+}
+
+/* Footer */
+footer {
+    text-align:center;
+    padding:15px;
+    background:#f5f5f5;
+    color:#1a1a1a;
+    font-size:13px;
+}
+
+/* Section background colors */
+.bg-light1 { background:#f2f8ff; }
+.bg-light2 { background:#fdf7f0; }
+.bg-light3 { background:#f9f9f9; }
+.bg-light4 { background:#f0fff4; }
+.bg-light5 { background:#fff7f7; }
+.bg-light6 { background:#fef9f9; }
+.bg-light7 { background:#f9fdfd; }
+.bg-light8 { background:#f0f0ff; }
+
+/* Custom PhD section */
+.bg-light-phd { background:#f0f8ff; }
+/* Non-credit courses section */
+.bg-light-noncredit { background:#f4faff; }
+
+/* Responsive */
+@media(max-width:800px) {
+    .hero-container {
+        flex-direction:column;
+        text-align:center;
+    }
+    .hero-pic {
+        margin-bottom:15px;
+        margin-right:0;
+    }
+}
+@media(max-width:600px) {
+    #hero h1 { font-size:1.7rem; }
+    .section h2 { font-size:1.3rem; }
+}
